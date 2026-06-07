@@ -1,15 +1,15 @@
-# Contribution [#]: [Issue Title]
+# Contribution [#14692]: [Admin UI - Unable to scroll on "sort" list of items]
 
-**Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Contribution Number:** [1]  
+**Student:** [Brandon Brown]  
+**Issue:** [https://github.com/medusajs/medusa/issues/14692]  
+**Status:** [Phase I] [Complete]
 
 ---
 
 ## Why I Chose This Issue
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+[This interests me because it works with auth, and I'm currently an intern on an auth team, so I can get good experience with working with auth problems]
 
 ---
 
@@ -17,19 +17,19 @@
 
 ### Problem Description
 
-[In your own words, what's broken or missing?]
+[The admin UI has a scrolling bug on list of items that are sorted]
 
 ### Expected Behavior
 
-[What should happen?]
+[Admin UI should be able to scroll on anything, no matter if sorted or not.]
 
 ### Current Behavior
 
-[What actually happens?]
+[It doesn't scroll well when items are sorted]
 
 ### Affected Components
 
-[Which parts of the codebase are involved?]
+[Admin UI copments and it's respective styling]
 
 ---
 
@@ -37,7 +37,7 @@
 
 ### Environment Setup
 
-[Notes on setting up your local development environment - challenges you faced, how you solved them]
+[Had to learn how to fork]
 
 ### Steps to Reproduce
 
@@ -47,7 +47,7 @@
 
 ### Reproduction Evidence
 
-- **Commit showing reproduction:** [Link to commit in your fork]
+- **Commit showing reproduction:** [[Link to commit in your fork](https://github.com/brandonb77706/medusa-adminui-bug)]
 - **Screenshots/logs:** [If applicable]
 - **My findings:** [What you discovered during reproduction]
 
